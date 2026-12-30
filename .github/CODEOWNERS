@@ -1,0 +1,23 @@
+# One approval from any person listed is enough.
+# The last matching line wins.
+
+# Shared files and anything not listed below
+*                        @221-bashar @yuvalad5
+
+# Docs: any teammate can approve
+/docs/
+
+/src/receiver/           @221-bashar @yuvalad5
+/tests/receiver/         @221-bashar @yuvalad5
+
+/src/dashboard/          @yuvalad5 @0xsapir
+/tests/dashboard/        @yuvalad5 @0xsapir
+
+/src/health/             @0xsapir @221-bashar
+/tests/health/           @0xsapir @221-bashar
+
+/lab/                    @imarder10-stack @0xchavy
+
+/src/test_events/        @0xchavy @imarder10-stack
+/tests/test_events/      @0xchavy @imarder10-stack
+/tests/full_system/      @0xchavy @imarder10-stack

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets and local settings
+.env
+*.pem
+*.key
+
+# Local data
+*.db
+*.sqlite3
+*.log
+
+# Virtual machines
+*.vmdk
+*.vmem
+*.ova
