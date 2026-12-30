@@ -21,7 +21,9 @@ We start these only after Version 1 works from start to finish.
 
 ## Project guide
 
+- **[Start here: step-by-step build guide](docs/build-guide.pdf)**, with a GitHub section for beginners
 - [Who does what, and how we review code](CONTRIBUTING.md)
+- [Project conventions: shared names, code style, avoiding conflicts](docs/conventions.md)
 - [Kanban board and first tasks](docs/kanban.md)
 - [Tools we use](docs/tools.md)
 

@@ -1,0 +1,5 @@
+# Same line endings on Windows and Linux
+* text=auto
+# Linux scripts break with Windows line endings
+*.sh text eol=lf
+*.pdf binary
