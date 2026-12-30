@@ -56,12 +56,12 @@ A change to this format needs a message to the whole team before it is merged.
 
 ## From task to merge
 
-1. Take a task from the board and move it to **In progress**.
-2. Create a branch from `main`, such as `feature/12-silent-source`. The number is the issue number.
+1. Take a task from the Jira board and move it to **In Progress**.
+2. Create a branch from `main`, such as `feature/LSM-14-silent-source`. `LSM-14` is the Jira task key.
 3. Make small commits with clear messages.
-4. Open a pull request and write `Closes #12` in it.
+4. Open a pull request, put the Jira key in its title, such as `LSM-14 Detect a silent source`, and move the task to **Review / test**.
 5. The automatic tests run, and your reviewer checks the change.
-6. Fix the comments. Once it is approved, **the author** merges it.
+6. Fix the comments. Once it is approved, **the author** merges it and moves the task to **Done**.
 
 Keep a pull request under about 200 changed lines. Merge with **Create a merge commit**, not squash, so each person's commits stay visible for grading.
 

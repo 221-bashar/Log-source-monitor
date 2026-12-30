@@ -1,33 +1,32 @@
 # Kanban board
 
-The live board is in **GitHub Projects**. This file explains the rules and lists the first tasks.
+The live board is in **Jira**, in the space `Log Source Monitor` (`LSM`). Ask Bashar for access. This file explains the rules and lists the first tasks.
 
 ## Columns
 
 | Column | Meaning | Move a task here when |
 |---|---|---|
-| Backlog | Everything we might do | Someone has an idea |
+| To Do | Everything we might do later | Someone has an idea |
 | This version | Needed for the version we are building now | The team agrees it is needed |
-| In progress | Being worked on today | You start it |
+| In Progress | Being worked on today | You start it |
 | Review / test | Waiting for a teammate | You open a pull request |
 | Done | Merged into `main` and working | The pull request is merged |
 
 ## Rules
 
-- Each person has one task in **In progress**.
+- Each person has one task in **In Progress**.
 - Every task has one owner.
 - A task should take a few days at most. Split bigger ones.
 - Move your own tasks.
 - If you are stuck for a day, add a comment to the task and tell the team on Discord.
 - The organizer checks the board before each weekly update.
 
-## Set up the board
+## Find your tasks
 
-1. Create a project in GitHub with the **Board** layout and link it to this repo.
-2. Rename or add columns to match the table above.
-3. Create one issue for each task below, choose its owner and add it to the board.
-4. Create two milestones, **Version 1** and **Version 2**, and add each issue to one.
-5. Give all five members write access to the board, and make it public so the instructor can see it.
+1. Accept the Jira invitation and open the **Board** tab.
+2. Click your picture above the columns to see only your tasks.
+3. Open a task to read its owner and "Done when" line.
+4. Tasks have the label `version-1` or `version-2`.
 
 ## First tasks
 
@@ -61,7 +60,7 @@ The live board is in **GitHub Projects**. This file explains the rules and lists
 | Test the full system | Chavi | One log type is stopped, detected and restored |
 | Record a Version 1 clip | Chavi | The clip is in the weekly update |
 
-### Backlog: Version 2 or later
+### To Do: Version 2 or later
 
 - Show late logs separately from silent ones
 - Avoid repeated alerts for the same problem

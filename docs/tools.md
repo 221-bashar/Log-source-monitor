@@ -2,7 +2,7 @@
 
 | Purpose | Tool | How we use it |
 |---|---|---|
-| Project management | GitHub Projects | One board for all tasks, linked to issues and pull requests |
+| Project management | Jira | One board for all tasks |
 | Method | Kanban | One active task per person |
 | Source control | GitHub | Short branches, merged through pull requests |
 | Documentation | GitHub Markdown | Kept in this repo, next to the code |
@@ -15,16 +15,11 @@
 | API documentation | Swagger / OpenAPI | Created automatically by FastAPI at `/docs` |
 | Testing | pytest | Each person tests their own part |
 
-## Why GitHub Projects and not Jira
+## Why Jira and not GitHub Projects
 
-Jira is free for a team our size and is good experience. We chose GitHub Projects because:
+Both can run a Kanban board. We chose Jira because the team leader already knows it and many companies use it.
 
-- tasks, code and reviews stay in one place
-- nobody needs another account or tool to learn
-- the course brief recommends it
-- the instructor can see the board and commits together as proof of each person's work
-
-If the team prefers Jira, use only Jira. Two boards will quickly disagree.
+Use only Jira for tasks. Two boards will quickly disagree.
 
 The columns, rules and first tasks are in [kanban.md](kanban.md).
 

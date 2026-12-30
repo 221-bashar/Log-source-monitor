@@ -6,7 +6,7 @@ Branches, pull requests and reviews are explained in [CONTRIBUTING.md](../CONTRI
 
 ## 1. Avoid merge conflicts
 
-- **Stay in your own folder.** If you need a change in someone else's part, ask the owner or open an issue.
+- **Stay in your own folder.** If you need a change in someone else's part, ask the owner or create a Jira task.
 - **Keep branches short:** one task, merged within two or three days.
 - **Update every morning,** before you start working. On your branch, run `git fetch`, then `git merge origin/main`.
 - **Change only what the task needs.** Do not reformat, rename or tidy other code in the same pull request.
@@ -79,10 +79,12 @@ Use exactly these spellings in code, tests, the database and the dashboard.
 
 | Type | Branch | Commit message |
 |---|---|---|
-| New feature | `feature/12-silent-source` | `Detect a silent source` |
-| Bug fix | `fix/18-wrong-status` | `Fix status at the exact time limit` |
-| Documents | `docs/21-setup-guide` | `Add lab setup steps` |
+| New feature | `feature/LSM-14-silent-source` | `Detect a silent source` |
+| Bug fix | `fix/LSM-30-wrong-status` | `Fix status at the exact time limit` |
+| Documents | `docs/LSM-9-setup-guide` | `Add lab setup steps` |
 | Practice | `practice/my-name` | `Add my introduction` |
+
+`LSM-14` is the Jira task key. Keep it in capital letters so Jira can link the branch to the task.
 
 Start a commit message with a verb: Add, Fix, Change or Remove. Do not write "update" or "changes" alone.
 

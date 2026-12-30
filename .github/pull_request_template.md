@@ -1,6 +1,6 @@
 ## What changed
 
-Closes #
+Jira task: LSM-
 
 ## How I tested it
 
